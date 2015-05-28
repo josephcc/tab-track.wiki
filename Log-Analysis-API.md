@@ -5,7 +5,7 @@ In [1]: import loaders
 
 In [2]: snapshots, focuses, navs = loaders.loadEverything('data/tabLogs.csv', 'data/focusLogs.csv', 'data/navLogs.csv')
 ```
-The `snapshots` variable is a list of `Snapshot` objects sorted by time.
+The `snapshots` variable is a list of `Snapshot` objects sorted by time. You should only need to use that object.
 
 ## Snapshot
 
