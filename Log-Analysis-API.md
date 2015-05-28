@@ -56,7 +56,7 @@ In [12]: print snapshots[3].tabs[1]
 The `Focus` object is an event of focus change, the attributes are:
 
 - `time`: timestamp of when the event happened
-- `windowId`: the window id of the focused window, -1 indicates switching other application
+- `windowId`: the window id of the focused window, -1 indicates switching to other applications
 - `id`: the tab id of the focused tab
 - `action`: type of action that triggered the focus change, wither 'windowChange' or 'tabChange'
 
