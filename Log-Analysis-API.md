@@ -1,6 +1,4 @@
-The `loaders.py` and `containers.py` files will help you read the log files from the extension, and provide simple API access to the data. There are four data types you need to know: `Snapshot`, `Tab`, and `Focus`. A `Snapshot` represent the state of every `Tabs` in a given time. Every time the state of your browser changes, a `Snapshot` is automatically taken by the extension. For example, when a new tab is created or closed, when a tab finished loading, when tabs are reordered, ..., etc.
-
-## Loading the Log Files
+The `loaders.py` and `containers.py` libraries will help you read the log files downloaded from the extension, and provide simple API access to the data. There are three data objects you need to know: `Snapshot`, `Tab`, and `Focus`. A `Snapshot` represent the state your browser at a given time period, including every `Tabs` and any focus changes during that time. Every time the state of your browser changes, a `Snapshot` is automatically taken by the extension. For example, when a new tab is created or closed, when a tab finished loading, when tabs are reordered, ..., etc. To load all the `Snapshot`s, run the following in the `analysis/` directory and with your logs under the `data/` directory:
 
 ```python
 In [1]: import loaders
