@@ -3,7 +3,7 @@ The `loaders.py` and `containers.py` libraries will help you read the log files 
 ```python
 In [1]: import loaders
 
-In [2]: snapshots, focuses, navs = loaders.loadEverything('data/tabLogs.csv', 'data/focusLogs.csv', 'data/navLogs.csv')
+In [2]: snapshots, _, _ = loaders.loadEverything('data/tabLogs.csv', 'data/focusLogs.csv', 'data/navLogs.csv')
 ```
 The `snapshots` variable is a list of `Snapshot` objects sorted by time, all information are included in the list of `Snapshot`s, and you should ignore the `focuses` and `navs` variables.
 
